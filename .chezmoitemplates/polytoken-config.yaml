@@ -2,7 +2,8 @@ version: 4
 modelgroups:
   polytoken:default_model_full: zai/glm-5.4(high)
   polytoken:default_model_mini: codex/gpt-6-luna-1m(high)
-  polytoken:execute_facet: zai/glm-5.3-flash
+  polytoken:execute_facet: zai/glm-5.4(high)
+  polytoken:researcher: codex/gpt-6.1-terra-1m(medium)[service_tier=priority]
   polytoken:plan_reviewer:
   - codex/gpt-6.2-astra-1m(medium)
   - codex/gpt-6.2-sol-1m(high)
@@ -57,7 +58,7 @@ autonomous_permission_matcher:
   max_consecutive_denials: 3
 daemon:
   spice_level: 2
-  log_level: debug
+  log_level: info
   goal_driver:
     plan_handoff_activate_goal: false
     agent_goal_auto_accept: false
