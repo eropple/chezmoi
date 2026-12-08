@@ -51,6 +51,12 @@ providers:
     auth:
       type: static_key
       key: ${UMANS_API_KEY}
+  copilot:
+    kind:
+      type: catalog
+      name: copilot
+    auth:
+      type: copilot_cli_login
 active_session:
   default_facet: plan
 default_permission_matcher: bypass_plus
