@@ -1,11 +1,11 @@
 version: 4
 modelgroups:
   polytoken:default_model_full: zai/glm-5.4(high)
-  polytoken:default_model_mini: codex/gpt-6-luna-1m(high)
+  polytoken:default_model_mini: zai/glm-5.3-flash(high)
   polytoken:execute_facet: zai/glm-5.4(high)
-  polytoken:researcher: codex/gpt-6.1-terra-1m(medium)[service_tier=priority]
+  polytoken:researcher: codex/gpt-6.1-terra-1m(medium)
   polytoken:plan_reviewer:
-  - codex/gpt-6.2-astra-1m(medium)
+  - codex/gpt-6.2-astra-1m(low)
   - codex/gpt-6.2-sol-1m(high)
   - zai/glm-5.4(max)
 providers:
@@ -16,20 +16,6 @@ providers:
     auth:
       type: codex_device
       profile: codex
-  deepinfra:
-    kind:
-      type: catalog
-      name: deepinfra
-    auth:
-      type: static_key
-      key: ${DEEPINFRA_API_KEY}
-  google-ai:
-    kind:
-      type: catalog
-      name: google-ai
-    auth:
-      type: static_key
-      key: ${GEMINI_API_KEY}
   zai:
     kind:
       type: catalog
@@ -37,13 +23,6 @@ providers:
     auth:
       type: static_key
       key: ${ZAI_API_KEY}
-  xiaomi:
-    kind:
-      type: catalog
-      name: xiaomi
-    auth:
-      type: static_key
-      key: ${MIMO_API_KEY}
   umans:
     kind:
       type: catalog

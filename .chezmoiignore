@@ -8,6 +8,8 @@ knowledge-base
 knowledge-base/**
 secrets
 secrets/**
+extrafiles
+extrafiles/**
 {{ if ne .chezmoi.os "linux" }}
 .local/bin/zjkick
 {{ end }}
