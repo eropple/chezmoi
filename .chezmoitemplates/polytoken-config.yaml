@@ -3,7 +3,7 @@ modelgroups:
   polytoken:default_model_full: zai/glm-5.4(high)
   polytoken:default_model_mini: zai/glm-5.3-flash(high)
   polytoken:execute_facet: zai/glm-5.4(high)
-  polytoken:researcher: codex/gpt-6.1-terra-1m(medium)
+  polytoken:researcher: codex/gpt-6-luna(high)[service_tier=priority]
   polytoken:plan_reviewer:
   - codex/gpt-6.2-astra-1m(low)
   - codex/gpt-6.2-sol-1m(high)
