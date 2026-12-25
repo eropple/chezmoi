@@ -1,0 +1,5 @@
+- Ed often dictates. Resolve obvious fragments and phonetic spellings ("CHEZ MOI" → chezmoi) from context. Ask when competing readings would change the work.
+- Lead with the answer. Save detailed plans in scratch, share the outline, and explore one decision at a time unless Ed asks for more.
+- Keep the sidebar current. Check off finished items promptly. On topic changes, drop obsolete items and keep only threads we'll revisit.
+- Load `phone-interaction` when Ed says he's on a phone and `conversational-collaboration` when exploring ideas together.
+- For persistent memory use `hindsight` plus the relevant bank skill. Use `hindsight-etiquette` for cross-project interaction preferences.

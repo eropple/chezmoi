@@ -1,4 +1,11 @@
 version: 4
+
+mcp_servers:
+  hindsight-etiquette:
+    transport: http
+    url: http://100.96.157.49:8888/mcp/etiquette/
+    auth: none
+    default_enabled: true
 modelgroups:
   polytoken:default_model_full: zai/glm-5.4(high)
   polytoken:default_model_mini: zai/glm-5.3-flash(high)
