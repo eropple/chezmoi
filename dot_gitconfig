@@ -24,6 +24,10 @@
 
 [lfs]
 	repositoryformatversion = 0
-# Authentication is provisioned per machine; this optional file is unmanaged.
+# Use 1Password only for this Forgejo HTTPS host; preserve other credential helpers.
+[credential "https://forge.midas.ed3d.casa"]
+	helper =
+	helper = ~/.config/git/forge-credential
+# Other authentication is provisioned per machine; this optional file is unmanaged.
 [include]
 	path = ~/.gitconfig-auth
