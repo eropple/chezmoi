@@ -53,3 +53,4 @@ fi
 
 # 8. Aliases (after plugins so they can override if needed)
 source "$ZSH_NG/config/aliases.zsh"
+source "$ZSH_NG/config/rechez.zsh"

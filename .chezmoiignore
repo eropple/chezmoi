@@ -2,6 +2,7 @@ AGENTS.md
 README.md
 bootstrap-linux.sh
 bootstrap-mac.sh
+post-apply.sh
 examples
 examples/**
 knowledge-base
